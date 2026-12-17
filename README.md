@@ -1,4 +1,4 @@
-# Hi, I'm Chibuikem (Chubi) 👋
+# Hi, I'm Chibuikem (Chubi) 
 
 I build data pipelines and the software around them: APIs, dashboards and full-stack web apps, mostly for finance. I'm 2026 Computer Science graduate from the University of Saskatchewan.
 
@@ -6,13 +6,13 @@ I work with data in Python and SQL: pulling it from APIs, cleaning and storing i
 
 ## What I'm working on
 
-- 💼 **Clerical Assistant, University of Saskatchewan (Dec 2026 to present):** automating office workflows with Power Automate, SharePoint and Microsoft Lists, so manual tracking and email steps run on their own.
-- 🏗️ **Building:** the data pipeline behind [Wealthview](https://github.com/Chubi1407/wealthview), a personal finance app. It starts with a script that generates bank transactions, and next it loads them into Postgres and turns them into spending reports with SQL.
-- 📚 **Learning:** data engineering in depth: SQL transforms, data modelling, testing with pytest, and automating pipelines with GitHub Actions.
+-  **Clerical Assistant, University of Saskatchewan (Dec 2026 to present):** automating office workflows with Power Automate, SharePoint and Microsoft Lists, so manual tracking and email steps run on their own.
+-  **Building:** the data pipeline behind [Wealthview](https://github.com/Chubi1407/wealthview), a personal finance app. It starts with a script that generates bank transactions, and next it loads them into Postgres and turns them into spending reports with SQL.
+-  **Learning:** data engineering in depth: SQL transforms, data modelling, testing with pytest, and automating pipelines with GitHub Actions.
 
 ## Experience
 
-- 🔬 **Research Assistant, USask Software Quality Lab (Summer 2026):** built Python and LLM pipelines that classify text and score the results against human labels.
+-  **Research Assistant, USask Software Quality Lab (Summer 2026):** built Python and LLM pipelines that classify text and score the results against human labels.
 
 ## Projects
 
