@@ -1,6 +1,6 @@
 # Hi, I'm Chibuikem (Chubi) 👋
 
-I'm a data analyst and developer, and a 2026 Computer Science graduate from the University of Saskatchewan.
+I build data pipelines and the software around them: APIs, dashboards and full-stack web apps, mostly for finance. I'm 2026 Computer Science graduate from the University of Saskatchewan.
 
 I work with data in Python and SQL: pulling it from APIs, cleaning and storing it, and turning it into dashboards and reports. I'm most interested in finance and fintech data.
 
